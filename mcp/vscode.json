@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "golfkit-key", "description": "GolfKit API key", "password": true }
+  ],
+  "servers": {
+    "golfkit": {
+      "type": "http",
+      "url": "https://api.golfkit.dev/mcp",
+      "headers": { "Authorization": "Bearer ${input:golfkit-key}" }
+    }
+  }
+}

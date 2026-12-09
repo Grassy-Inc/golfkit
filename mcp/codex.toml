@@ -1,0 +1,3 @@
+[mcp_servers.golfkit]
+url = "https://api.golfkit.dev/mcp"
+bearer_token_env_var = "GOLFKIT_API_KEY"
