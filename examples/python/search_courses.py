@@ -26,8 +26,13 @@ def call(tool, args):
         with urllib.request.urlopen(req) as res:
             return json.load(res)
     except urllib.error.HTTPError as e:
-        err = json.load(e).get("error", {})
-        sys.exit(f"{tool}: {err.get('code', e.code)} {err.get('message', '')}")
+        try:
+            err = json.load(e).get("error", {})
+        except ValueError:
+            err = {}
+        sys.exit(f"{tool}: {err.get('code', e.code)} {err.get('message', e.reason)}")
+    except urllib.error.URLError as e:
+        sys.exit(f"{tool}: could not reach GolfKit ({e.reason})")
 
 
 query = sys.argv[1] if len(sys.argv) > 1 else "Pebble Beach"
@@ -35,10 +40,10 @@ search = call("search_courses", {"query": query, "limit": 3})
 for c in search["data"]["results"]:
     place = ", ".join(p for p in (c.get("city"), c.get("state"), c.get("country")) if p)
     print(f"{c['id']}  {c['name']}, {place}  maps: {'yes' if c.get('holeGeometryAvailable') else 'no'}")
-print(f"search cost ${search['usage']['costMicros'] / 1e6:.2f}")
+print(f"search cost ${search.get('usage', {}).get('costMicros', 0) / 1e6:.2f}")
 
 results = search["data"]["results"]
 if results:
     tees = call("list_tees", {"courseId": results[0]["id"]})
     print(json.dumps(tees["data"], indent=2))
-    print(f"list_tees cost ${tees['usage']['costMicros'] / 1e6:.2f}")
+    print(f"list_tees cost ${tees.get('usage', {}).get('costMicros', 0) / 1e6:.2f}")

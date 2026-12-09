@@ -7,20 +7,20 @@
 - **REST:** `POST https://api.golfkit.dev/v1/tools/{tool}`
 - **OpenAPI:** <https://api.golfkit.dev/openapi.json>
 - **For agents:** [llms.txt](https://golfkit.dev/llms.txt), [llms-full.txt](https://golfkit.dev/llms-full.txt), [agent setup skill](https://golfkit.dev/skill.md)
-- **Pricing:** prepaid credits, billed per call, from $0.01 a call. No subscription. Failed calls and calls that find no data are not charged. [All prices](https://golfkit.dev/pricing)
+- **Pricing:** prepaid credits, billed per call, from $0.01 a call. No subscription. Errors and empty results are refunded automatically (`charged: false`). [All prices](https://golfkit.dev/pricing), [billing and errors](https://golfkit.dev/docs#billing-errors)
 
 This repository holds setup snippets and small examples. The GolfKit service itself is not open source.
 
 ## What's in it
 
-59 tools, each priced per call:
+59 tools listed at <https://golfkit.dev/tools> (three coming soon), each priced per call:
 
 | Group | Examples |
 | --- | --- |
 | Course search and info | `search_courses`, `get_course`, `get_course_profile`, `find_courses_by_architect` |
 | Tee sets and scorecards | `list_tees`, `get_tee_scorecard`, `get_tee_rating` |
 | Handicap and scoring | `get_course_handicap`, `get_strokes_on_hole`, `score_hole` (World Handicap System) |
-| Hole geometry | `list_holes`, `get_green`, `get_fairway`, `get_bunkers`, `get_water` (GeoJSON) |
+| Hole geometry | `list_holes`, `get_green_shape`, `get_fairway`, `get_bunkers`, `get_water` (GeoJSON) |
 | Per-shot GPS | `locate_golfer`, `get_green_distances`, `get_hazard_distances`, `get_layup` |
 | Elevation and greens | `get_hole_elevation`, `get_plays_like`, `get_green_3d`, `get_green_slope`, `get_putt_read` |
 | Swing analysis | `start_swing_analysis`, `get_swing_score`, `get_swing_findings`, `get_swing_coaching` |
