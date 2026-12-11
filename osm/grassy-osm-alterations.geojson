@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "Grassy alterations to OpenStreetMap-derived golf holes",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "features": [
   {
    "type": "Feature",
@@ -13,7 +13,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-21T09:14:43.000Z",
+    "correctedAt": "2026-10-21T09:14:43.749Z",
     "kind": "hole_line"
    },
    "geometry": {
@@ -43,7 +43,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-21T09:14:43.000Z",
+    "correctedAt": "2026-10-21T09:14:43.749Z",
     "kind": "tee_point"
    },
    "geometry": {
@@ -63,7 +63,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-21T09:14:43.000Z",
+    "correctedAt": "2026-10-21T09:14:43.749Z",
     "kind": "fairway_point"
    },
    "geometry": {
@@ -83,7 +83,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-21T09:14:43.000Z",
+    "correctedAt": "2026-10-21T09:14:43.749Z",
     "kind": "green_point"
    },
    "geometry": {
@@ -103,7 +103,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-11-23T19:20:36.000Z",
+    "correctedAt": "2026-11-23T19:20:36.193Z",
     "kind": "hole_line"
    },
    "geometry": {
@@ -133,7 +133,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-11-23T19:20:36.000Z",
+    "correctedAt": "2026-11-23T19:20:36.193Z",
     "kind": "tee_point"
    },
    "geometry": {
@@ -153,7 +153,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-11-23T19:20:36.000Z",
+    "correctedAt": "2026-11-23T19:20:36.193Z",
     "kind": "fairway_point"
    },
    "geometry": {
@@ -173,7 +173,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-11-23T19:20:36.000Z",
+    "correctedAt": "2026-11-23T19:20:36.193Z",
     "kind": "green_point"
    },
    "geometry": {
@@ -193,7 +193,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-27T16:54:06.000Z",
+    "correctedAt": "2026-10-27T16:54:06.871Z",
     "kind": "hole_line"
    },
    "geometry": {
@@ -223,7 +223,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-27T16:54:06.000Z",
+    "correctedAt": "2026-10-27T16:54:06.871Z",
     "kind": "tee_point"
    },
    "geometry": {
@@ -243,7 +243,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-27T16:54:06.000Z",
+    "correctedAt": "2026-10-27T16:54:06.871Z",
     "kind": "fairway_point"
    },
    "geometry": {
@@ -263,7 +263,7 @@
     "moved": [
      "tee"
     ],
-    "correctedAt": "2026-10-27T16:54:06.000Z",
+    "correctedAt": "2026-10-27T16:54:06.871Z",
     "kind": "green_point"
    },
    "geometry": {
