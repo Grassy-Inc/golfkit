@@ -134,6 +134,7 @@ Each example makes two calls, about $0.02 in total.
 
 - Using the GolfKit API is governed by the [API terms](https://api.golfkit.dev/terms) and the [website terms](https://golfkit.dev/terms). See also the [privacy policy](https://golfkit.dev/privacy).
 - The code and snippets in this repository are under the [MIT license](LICENSE). The license covers these examples only, not the API or its data.
+- OpenStreetMap-derived geometry is under the ODbL 1.0. How Grassy derives it from OpenStreetMap, and the file of Grassy's alterations, are in [`osm/`](osm/) (ODbL 1.0, © OpenStreetMap contributors, not MIT).
 - Questions or a security report: developers@grassy.golf. See [SECURITY.md](SECURITY.md).
 
 Made by [Grassy](https://grassy.golf).

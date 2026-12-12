@@ -1,0 +1,278 @@
+{
+ "type": "FeatureCollection",
+ "name": "Grassy alterations to OpenStreetMap-derived golf holes",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2622",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-21",
+    "kind": "hole_line"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -118.3732979465573,
+      33.79620975279417
+     ],
+     [
+      -118.3753941,
+      33.79563259999999
+     ],
+     [
+      -118.37666193112653,
+      33.79556705456454
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2622",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-21",
+    "kind": "tee_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.3732979465573,
+     33.79620975279417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2622",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-21",
+    "kind": "fairway_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.37488285497255,
+     33.79570758320215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2622",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-21",
+    "kind": "green_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.37666193112653,
+     33.79556705456454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2924",
+    "hole": 10,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-11-23",
+    "kind": "hole_line"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -76.37044941920719,
+      39.46813220583701
+     ],
+     [
+      -76.3686741,
+      39.469508399999995
+     ],
+     [
+      -76.36880101637196,
+      39.47077589783486
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2924",
+    "hole": 10,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-11-23",
+    "kind": "tee_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.37044941920719,
+     39.46813220583701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2924",
+    "hole": 10,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-11-23",
+    "kind": "fairway_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.36917065566205,
+     39.469165031451226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "2924",
+    "hole": 10,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-11-23",
+    "kind": "green_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.36880101637196,
+     39.47077589783486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "42272",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-27",
+    "kind": "hole_line"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -95.76765901966583,
+      36.08676467946538
+     ],
+     [
+      -95.7677449,
+      36.085160900000005
+     ],
+     [
+      -95.76866615894733,
+      36.08434098567329
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "42272",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-27",
+    "kind": "tee_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.76765901966583,
+     36.08676467946538
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "42272",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-27",
+    "kind": "fairway_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.76770998277061,
+     36.08557975624728
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "courseId": "42272",
+    "hole": 1,
+    "status": "trusted",
+    "moved": [
+     "tee"
+    ],
+    "correctedAt": "2026-10-27",
+    "kind": "green_point"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.76866615894733,
+     36.08434098567329
+    ]
+   }
+  }
+ ]
+}
