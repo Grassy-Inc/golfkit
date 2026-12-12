@@ -29,7 +29,8 @@ Feature polygons and lines (not hole lines) are simplified with the Douglas–Pe
 ## 3. Grouping into courses
 
 - **Outside the US:** each `leisure=golf_course` area is one course. The holes, greens and other features inside it belong to that course. A course needs at least 3 holes. Where footprints overlap by more than 70% of the smaller one, they are treated as the same course and the one with more holes is kept. A footprint whose center is within 400 m of a course Grassy already maps from other sources is skipped.
-- **In the US:** holes and greens are grouped by distance. Everything within 1,300 m of a course's location belongs to that course. The other features are those whose center lies inside an area around the course's holes (the convex hull of the hole lines and green points, widened by about 45 m).
+- **In the US, from the Overpass API:** the `leisure=golf_course` areas within 2,500 m of the course's location are fetched, and each hole goes to the area that contains its midpoint (else the nearest area). Of those groups, the one whose hole lengths best match the course's published yardages, and that covers at least 70% of its holes (counting at most 9), is kept. Failing that, the largest group is kept.
+- **In the US, from Geofabrik extracts:** holes and greens are grouped by distance. Everything within 1,300 m of a course's location belongs to that course. The other features are those whose center lies inside an area around the course's holes (the convex hull of the hole lines and green points, widened by about 45 m).
 - Each course is linked to Grassy's own course list by location and name. That link is an identifier only. Grassy's course list (names, scorecards, ratings and other details) is a separate database and not part of the OpenStreetMap-derived database.
 
 ## 4. Holes and derived values
@@ -60,15 +61,15 @@ Courses may also get standing water from OpenStreetMap that the golf tags miss:
 - **Tags:** `natural=water`, any `water=*` except `wastewater`, `landuse=reservoir`, and `landuse=basin` + `basin=retention`. Only closed areas count. Multipolygons are assembled from all their member ways, with inner rings kept as islands.
 - **Clipping:** each water body is cut to the course footprint. A piece is kept only if it is at least 100 m². If the water body crosses the course boundary (less than 95% inside), the inside piece must also still exist after shrinking it inward by 6 m.
 - **Overlaps:** a piece at least 50% covered by golf-tagged water, or by water already added, is skipped. Any part lying under a green, tee or bunker, or on an island of a golf water hazard, is removed, and so is any overlap with water already there.
-- **Clean-up:** each piece is opened by 6 m, which removes strips narrower than about 12 m. It is then split around any islands, so every published piece is a simple polygon.
+- **Clean-up:** where something was cut away (a green, tee, bunker, island or existing water), the piece is opened by 6 m, which removes leftover strips narrower than about 12 m next to the cut. Other narrow water is kept. Each piece is then split around any islands, so every published piece is a simple polygon.
 
 ## 7. Manual alterations
 
-A small number of holes were corrected by hand after review, on 3 courses as of December 11, 2026. Each correction is in `grassy-osm-alterations.geojson` (GeoJSON, WGS 84), keyed by course and hole number. Corrections are applied in this order:
+A small number of holes were corrected by hand (including corrections still under review), on 3 courses as of December 11, 2026. Each correction is in `grassy-osm-alterations.geojson` (GeoJSON, WGS 84), keyed by course and hole number. Corrections are applied in this order:
 
 1. If a course has a `hole_order` entry, its holes are renumbered first.
 2. For each corrected hole, the correction replaces the tee (the first point of the corrected line), the hole line, the green center, the front and back points, and the green depth.
-3. The hole's number, par and yardage are kept, and its dogleg is cleared.
+3. The hole's par and yardage are kept (after a renumbering, they move with the hole), and its dogleg is cleared. A correction for a hole missing from the OpenStreetMap data adds it as a new hole, with no par or yardage.
 
 ## What is not included
 
