@@ -3,7 +3,7 @@
 Under section 4.6(b) of the Open Database License 1.0 (ODbL), this document describes how Grassy builds the OpenStreetMap-derived golf course geometry served by the GolfKit API. It sets out the method of the alterations to the OpenStreetMap database, and it comes with a file of the manual alterations ([`grassy-osm-alterations.geojson`](grassy-osm-alterations.geojson)). Both are free to download here, and this folder is the copy Grassy keeps up to date.
 
 - **Source:** OpenStreetMap. © OpenStreetMap contributors. Available under the ODbL 1.0: https://www.openstreetmap.org/copyright
-- **Snapshot:** OpenStreetMap data as it stood when each course was built, between July and October 2026. It was read from Geofabrik regional extracts (https://download.geofabrik.de/) and, for some US courses, from the Overpass API. Standing water (step 6) was added in October to December 2026, from a US water extract and, elsewhere, from the Overpass API. Anyone can reproduce the OpenStreetMap state on those dates from the full-history planet file (https://planet.openstreetmap.org/).
+- **Snapshot:** OpenStreetMap data as it stood when each course was built, between July and October 2026. It was read from Geofabrik regional extracts (https://download.geofabrik.de/) and, for some US courses, from the Overpass API. Standing water (step 6) was added in October to December 2026, from a US water extract and, elsewhere, from the Overpass API. Anyone can reproduce the OpenStreetMap state on those dates from the full-history planet file (https://planet.openstreetmap.org/). A course can also be refreshed later from current OpenStreetMap, hole by hole (step 8).
 - **License of the result:** ODbL 1.0, with the attribution "© OpenStreetMap contributors".
 
 ## 1. Extraction
@@ -70,6 +70,17 @@ A small number of holes were corrected by hand (including corrections still unde
 1. If a course has a `hole_order` entry, its holes are renumbered first.
 2. For each corrected hole, the correction replaces the tee (the first point of the corrected line), the hole line, the green center, the front and back points, and the green depth.
 3. The hole's par and yardage are kept (after a renumbering, they move with the hole), and its dogleg is cleared. A correction for a hole missing from the OpenStreetMap data adds it as a new hole, with no par or yardage.
+
+## 8. Refreshing a course from current OpenStreetMap
+
+There is no automatic refresh schedule. Since December 18, 2026, a GolfKit developer can ask for one course to be refreshed with the `request_course_refresh` tool (for example after fixing a hole in OpenStreetMap), and `get_course_refresh` reports the result:
+
+1. The course's area is read from the Overpass API as it is at that moment: `golf=hole` and `golf=green` ways and relations, and `leisure=golf_course` areas. An answer whose data is more than 24 hours old is not used.
+2. A hole belongs to the course when the midpoint of its line lies inside the `leisure=golf_course` area that holds most of the course's current greens. If no such area is mapped, the midpoint must be within 400 m of the course's current holes.
+3. Each hole is derived as in steps 2 and 4: the line's direction, the green within 80 m of its end, the front, center and back, the measured length, and the same scorecard or par check. The line is kept as mapped, with at most 24 points. The green's center is its centroid.
+4. A hole whose tee and green are each within 9 m of what Grassy already serves is left as it is. Every other hole that passes the checks is reviewed against satellite imagery (Claude). A hole that passes the review is served from then on as a correction to the course, with the same OpenStreetMap attribution. Its par stays, and a measured yardage is measured again along the new line.
+
+Refreshed holes are served the same way as the manual corrections in step 7, so they are also listed in `grassy-osm-alterations.geojson` from its next monthly update.
 
 ## What is not included
 
