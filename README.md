@@ -7,7 +7,7 @@
 - **REST:** `POST https://api.golfkit.dev/v1/tools/{tool}`
 - **OpenAPI:** <https://api.golfkit.dev/openapi.json>
 - **For agents:** [llms.txt](https://golfkit.dev/llms.txt), [llms-full.txt](https://golfkit.dev/llms-full.txt), [agent setup skill](https://golfkit.dev/skill.md)
-- **Pricing:** prepaid credits, billed per call, from $0.01 a call. No subscription. Errors and empty results are refunded automatically (`charged: false`). [All prices](https://golfkit.dev/pricing), [billing and errors](https://golfkit.dev/docs#billing-errors)
+- **Pricing:** prepaid credits, billed per call, from $0.001 a call. No subscription. Errors and empty results are refunded automatically (`charged: false`). [All prices](https://golfkit.dev/pricing), [billing and errors](https://golfkit.dev/docs#billing-errors)
 
 This repository holds setup snippets and small examples. The GolfKit service itself is not open source.
 
@@ -124,7 +124,7 @@ Examples that search for a course and then read its tee sets:
 - [`examples/typescript/search-courses.ts`](examples/typescript/search-courses.ts) (Node 22.6+, tsx or Deno; no dependencies)
 - [`examples/python/search_courses.py`](examples/python/search_courses.py) (Python 3.9+, standard library only)
 
-Each example makes two calls, about $0.02 in total.
+Each example makes two calls, about $0.002 in total.
 
 ## Limits
 

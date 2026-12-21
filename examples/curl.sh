@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Search for a golf course, then list its tee sets. Two calls, about $0.02.
+# Search for a golf course, then list its tee sets. Two calls, about $0.002.
 # Needs: GOLFKIT_API_KEY in the environment, curl and jq.
 set -euo pipefail
 : "${GOLFKIT_API_KEY:?Set GOLFKIT_API_KEY (get a key at https://golfkit.dev/login?start=1)}"
