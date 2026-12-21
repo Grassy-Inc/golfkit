@@ -1,4 +1,4 @@
-"""Search for a golf course, then list its tee sets. Two calls, about $0.02.
+"""Search for a golf course, then list its tee sets. Two calls, about $0.002.
 
 Run: GOLFKIT_API_KEY=gk_live_... python3 search_courses.py "Pebble Beach"
 Python 3.9+, standard library only.

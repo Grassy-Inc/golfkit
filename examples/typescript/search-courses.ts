@@ -1,4 +1,4 @@
-// Search for a golf course, then list its tee sets. Two calls, about $0.02.
+// Search for a golf course, then list its tee sets. Two calls, about $0.002.
 // Run with Node 22.6+ (`node --experimental-strip-types search-courses.ts "Pebble Beach"`), tsx or Deno. No dependencies.
 const API = 'https://api.golfkit.dev/v1/tools';
 const key = process.env.GOLFKIT_API_KEY;
