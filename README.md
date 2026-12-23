@@ -1,6 +1,6 @@
 # GolfKit by Grassy
 
-**Golf API and MCP server for developers and AI agents.** Course data, scorecards, GPS yardages, hole maps, lidar elevation, 3D greens, handicap math and AI swing analysis, with one API key over REST or MCP.
+**Golf API and MCP server for developers and AI agents.** Course data, scorecards, GPS yardages, hole maps, lidar elevation, 3D greens, handicap math, tee times and AI swing analysis, with one API key over REST or MCP.
 
 - **Website and docs:** <https://golfkit.dev>
 - **MCP server (Streamable HTTP):** `https://api.golfkit.dev/mcp`
@@ -13,18 +13,20 @@ This repository holds setup snippets and small examples. The GolfKit service its
 
 ## What's in it
 
-59 tools listed at <https://golfkit.dev/tools> (three coming soon), each priced per call:
+70+ tools, priced per call (the three wind tools are coming soon):
 
 | Group | Examples |
 | --- | --- |
 | Course search and info | `search_courses`, `get_course`, `get_course_profile`, `find_courses_by_architect` |
+| Tee times | `search_tee_times`, `get_booking_options` |
 | Tee sets and scorecards | `list_tees`, `get_tee_scorecard`, `get_tee_rating` |
 | Handicap and scoring | `get_course_handicap`, `get_strokes_on_hole`, `score_hole` (World Handicap System) |
 | Hole geometry | `list_holes`, `get_green_shape`, `get_fairway`, `get_bunkers`, `get_water` (GeoJSON) |
+| Map images | `get_hole_map`, `get_course_map` |
 | Per-shot GPS | `locate_golfer`, `get_green_distances`, `get_hazard_distances`, `get_layup` |
 | Elevation and greens | `get_hole_elevation`, `get_plays_like`, `get_green_3d`, `get_green_slope`, `get_putt_read` |
-| Swing analysis | `start_swing_analysis`, `get_swing_score`, `get_swing_findings`, `get_swing_coaching` |
-| Game data | `get_playable_hole`, `get_playable_course` (height and surface grids) |
+| Swing analysis | `start_swing_analysis`, `get_swing_score`, `get_swing_findings`, `get_swing_coaching`, `start_shot_tracer` |
+| Game data | `get_playable_hole`, `get_playable_course`, `bake_course` (height and surface grids) |
 
 Every tool, its inputs and its price: <https://golfkit.dev/tools>
 
@@ -125,6 +127,14 @@ Examples that search for a course and then read its tee sets:
 - [`examples/python/search_courses.py`](examples/python/search_courses.py) (Python 3.9+, standard library only)
 
 Each example makes two calls, about $0.002 in total.
+
+## Guides
+
+- [Build a golf GPS app without mapping courses](https://golfkit.dev/build-a-golf-gps-app): find the course, detect the hole, get green and hazard yardages
+- [Golf course API](https://golfkit.dev/golf-course-api) and [golf course database](https://golfkit.dev/golf-course-database): what each course record holds and what you may store
+- [Golf MCP server](https://golfkit.dev/golf-mcp-server): use golf data in Claude Code, Cursor or Codex
+- [Green and elevation API](https://golfkit.dev/golf-green-and-elevation-api): lidar elevation, plays-like distance, green slope and putt reads
+- [Free golf APIs](https://golfkit.dev/free-golf-api) and [eight golf APIs compared](https://golfkit.dev/golf-api-comparison): when another option is the better pick
 
 ## Limits
 
