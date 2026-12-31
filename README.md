@@ -7,7 +7,7 @@
 - **REST:** `POST https://api.golfkit.dev/v1/tools/{tool}`
 - **OpenAPI:** <https://api.golfkit.dev/openapi.json>
 - **For agents:** [llms.txt](https://golfkit.dev/llms.txt), [llms-full.txt](https://golfkit.dev/llms-full.txt), [agent setup skill](https://golfkit.dev/skill.md)
-- **Pricing:** prepaid credits, billed per call, from $0.001 a call. No subscription. Errors and empty results are refunded automatically (`charged: false`). [All prices](https://golfkit.dev/pricing), [billing and errors](https://golfkit.dev/docs#billing-errors)
+- **Pricing:** prepaid credits, billed per call, from $0.001 a call. Showing data live needs no subscription. To keep courses in your app (servers, offline, inside a release), the App Plan is $49 a month or $490 a year per app. Errors and empty results are refunded automatically (`charged: false`). [All prices](https://golfkit.dev/pricing), [billing and errors](https://golfkit.dev/docs#billing-errors)
 
 This repository holds setup snippets and small examples. The GolfKit service itself is not open source.
 
@@ -26,7 +26,7 @@ This repository holds setup snippets and small examples. The GolfKit service its
 | Per-shot GPS | `locate_golfer`, `get_green_distances`, `get_hazard_distances`, `get_layup` |
 | Elevation and greens | `get_hole_elevation`, `get_plays_like`, `get_green_3d`, `get_green_slope`, `get_putt_read` |
 | Swing analysis | `start_swing_analysis`, `get_swing_score`, `get_swing_findings`, `get_swing_coaching`, `start_shot_tracer` |
-| Game data | `get_playable_hole`, `get_playable_course`, `bake_course` (height and surface grids) |
+| Game data | `get_playable_hole`, `get_playable_course`, `bake_course` (height and surface grids; needs the [App Plan](https://golfkit.dev/pricing#plans)) |
 
 Every tool, its inputs and its price: <https://golfkit.dev/tools>
 
@@ -142,6 +142,7 @@ Each example makes two calls, about $0.002 in total.
 
 ## Terms and license
 
+- **Show the credit:** every screen that shows GolfKit data must show "Data by GolfKit", linked to <https://golfkit.dev>. In a game, put it in a corner during play, or on each course's loading screen and in the main menu.
 - Using the GolfKit API is governed by the [API terms](https://api.golfkit.dev/terms) and the [website terms](https://golfkit.dev/terms). See also the [privacy policy](https://golfkit.dev/privacy).
 - The code and snippets in this repository are under the [MIT license](LICENSE). The license covers these examples only, not the API or its data.
 - OpenStreetMap-derived geometry is under the ODbL 1.0. How Grassy derives it from OpenStreetMap, and the file of Grassy's alterations, are in [`osm/`](osm/) (ODbL 1.0, © OpenStreetMap contributors, not MIT).
