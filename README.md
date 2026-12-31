@@ -142,6 +142,7 @@ Each example makes two calls, about $0.002 in total.
 
 ## Terms and license
 
+- **Show the credit:** every screen that shows GolfKit data must show "Data by GolfKit", linked to <https://golfkit.dev>. In a game, put it in a corner during play, or on each course's loading screen and in the main menu.
 - Using the GolfKit API is governed by the [API terms](https://api.golfkit.dev/terms) and the [website terms](https://golfkit.dev/terms). See also the [privacy policy](https://golfkit.dev/privacy).
 - The code and snippets in this repository are under the [MIT license](LICENSE). The license covers these examples only, not the API or its data.
 - OpenStreetMap-derived geometry is under the ODbL 1.0. How Grassy derives it from OpenStreetMap, and the file of Grassy's alterations, are in [`osm/`](osm/) (ODbL 1.0, © OpenStreetMap contributors, not MIT).
